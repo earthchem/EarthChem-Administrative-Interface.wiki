@@ -1,11 +1,11 @@
-### Root Landing Pages
+# Root Landing Pages
 
 ***
-## Analytical Method
+### Analytical Method
 http://admin.earthchemportal.org/?page=analyticalmethod
-## Chemical Analysis
+### Chemical Analysis
 http://admin.earthchemportal.org/?page=chemicalanalysis
-## Equipment
+### Equipment
 http://admin.earthchemportal.org/?page=equipment
-## Expedition
+### Expedition
 http://admin.earthchemportal.org/?page=expedition
